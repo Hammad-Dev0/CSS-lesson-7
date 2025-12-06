@@ -1,0 +1,33 @@
+
+
+a[target="_blank"] {
+    color: red !important;
+    background-color: yellow;
+}
+
+[alt~="tree"] {
+    border: 5px solid green;
+    margin-top: 40px;
+}
+
+
+/* form */
+input[type="text"] {
+    border: 2px solid blue;
+    padding: 5px;
+    display: inline-block;
+    width: 70%;
+    margin: 20px auto;
+     background-color: lightgray;
+     box-sizing: border-box;
+}
+
+p{
+    color:yellow !important;
+}
+#para{
+    color:rgb(118, 24, 218);
+}
+.one{
+    color:green;
+}
